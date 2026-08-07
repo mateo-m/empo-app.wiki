@@ -9,7 +9,7 @@ Empo does not collect, transmit, or share any personal data. There are no analyt
 ## Data stored on your device
 Empo stores the following data locally on your device. None of it leaves your device.
 - Game files you import live in the app's Documents directory.
-- Save files live in a shared Data directory, so game updates and re-imports keep your progress.
+- Save files usually live in a shared Data directory, so game updates and re-imports keep your progress. Some games keep their save files inside their own game folder instead.
 - Imports can also create a Rescued Saves folder and a Duplicate Games folder.
 - Layout profiles you create live in a Profiles directory.
 - App preferences (theme, display mode, and similar) live in UserDefaults.
